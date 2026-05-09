@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SleepLogExporter</string>
+    <string name="app_name_cn">睡眠日志导出</string>
+    <string name="app_desc">读取本人授权的睡眠记录，并导出为本地 JSON 文件，用于个人日志整理。</string>
+</resources>
